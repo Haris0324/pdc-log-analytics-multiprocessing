@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Generate million-line log",
+      "type": "process",
+      "command": "python",
+      "args": ["pdc_analytics.py", "generate", "--lines", "1000000", "--seed", "334"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run unit tests",
+      "type": "process",
+      "command": "python",
+      "args": ["-m", "unittest", "-v"],
+      "group": {"kind": "test", "isDefault": true},
+      "problemMatcher": []
+    },
+    {
+      "label": "Verify serial and parallel",
+      "type": "process",
+      "command": "python",
+      "args": ["pdc_analytics.py", "verify", "--workers", "4"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Run full benchmark",
+      "type": "process",
+      "command": "python",
+      "args": ["benchmark.py"],
+      "problemMatcher": []
+    }
+  ]
+}
