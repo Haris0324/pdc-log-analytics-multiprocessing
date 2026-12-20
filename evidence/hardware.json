@@ -1,0 +1,9 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.2",
+  "cpu": "AMD Ryzen 5 7430U with Radeon Graphics",
+  "physical_cores": 6,
+  "logical_cpus": 12,
+  "available_logical_cpus": 12,
+  "ram_GiB": 7.41
+}

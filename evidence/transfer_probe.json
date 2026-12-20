@@ -1,0 +1,6 @@
+{
+  "payload_bytes": 336272,
+  "empty_roundtrip_s": 0.00015239999993355013,
+  "payload_roundtrip_s": 0.0006496999994851649,
+  "estimated_one_way_s": 0.0002486499997758074
+}

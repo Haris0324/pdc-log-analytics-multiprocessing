@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#172033">
+<text x="75" y="28" font-size="20">Stage work sums, million lines</text>
+<text x="12" y="52" font-size="12">seconds</text>
+<path d="M75 345.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="349.0" text-anchor="end" font-size="11">0</text>
+<path d="M75 289.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="293.0" text-anchor="end" font-size="11">0.84</text>
+<path d="M75 233.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="237.0" text-anchor="end" font-size="11">1.7</text>
+<path d="M75 177.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="181.0" text-anchor="end" font-size="11">2.5</text>
+<path d="M75 121.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="125.0" text-anchor="end" font-size="11">3.4</text>
+<path d="M75 65.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="69.0" text-anchor="end" font-size="11">4.2</text>
+<text x="130.0" y="366" text-anchor="middle" font-size="12">Read</text>
+<rect x="98.0" y="342.81036527560445" width="30" height="2.189634724395558" fill="#2563eb"/>
+<text x="114.0" y="338.81036527560445" text-anchor="middle" font-size="10">0.033</text>
+<rect x="130.0" y="341.7767109319909" width="30" height="3.223289068009107" fill="#0d9488"/>
+<text x="146.0" y="337.7767109319909" text-anchor="middle" font-size="10">0.048</text>
+<text x="240.0" y="366" text-anchor="middle" font-size="12">Parse</text>
+<rect x="208.0" y="169.55075615877368" width="30" height="175.44924384122632" fill="#2563eb"/>
+<text x="224.0" y="165.55075615877368" text-anchor="middle" font-size="10">2.6</text>
+<rect x="240.0" y="65.0" width="30" height="280.0" fill="#0d9488"/>
+<text x="256.0" y="61.0" text-anchor="middle" font-size="10">4.2</text>
+<text x="350.0" y="366" text-anchor="middle" font-size="12">Encode</text>
+<rect x="318.0" y="345.0" width="30" height="0.0" fill="#2563eb"/>
+<text x="334.0" y="341.0" text-anchor="middle" font-size="10">0</text>
+<rect x="350.0" y="342.2492953603246" width="30" height="2.750704639675418" fill="#0d9488"/>
+<text x="366.0" y="338.2492953603246" text-anchor="middle" font-size="10">0.041</text>
+<text x="460.0" y="366" text-anchor="middle" font-size="12">IPC est.</text>
+<rect x="428.0" y="345.0" width="30" height="0.0" fill="#2563eb"/>
+<text x="444.0" y="341.0" text-anchor="middle" font-size="10">0</text>
+<rect x="460.0" y="344.80052659922393" width="30" height="0.19947340077604422" fill="#0d9488"/>
+<text x="476.0" y="340.80052659922393" text-anchor="middle" font-size="10">0.003</text>
+<text x="570.0" y="366" text-anchor="middle" font-size="12">Decode</text>
+<rect x="538.0" y="345.0" width="30" height="0.0" fill="#2563eb"/>
+<text x="554.0" y="341.0" text-anchor="middle" font-size="10">0</text>
+<rect x="570.0" y="340.20922223362993" width="30" height="4.790777766370054" fill="#0d9488"/>
+<text x="586.0" y="336.20922223362993" text-anchor="middle" font-size="10">0.072</text>
+<text x="680.0" y="366" text-anchor="middle" font-size="12">Merge</text>
+<rect x="648.0" y="342.7114642264595" width="30" height="2.2885357735405276" fill="#2563eb"/>
+<text x="664.0" y="338.7114642264595" text-anchor="middle" font-size="10">0.034</text>
+<rect x="680.0" y="342.1564912266103" width="30" height="2.8435087733897277" fill="#0d9488"/>
+<text x="696.0" y="338.1564912266103" text-anchor="middle" font-size="10">0.043</text>
+<rect x="75" y="395" width="12" height="12" fill="#2563eb"/>
+<text x="93" y="406" font-size="12">Serial</text>
+<rect x="230" y="395" width="12" height="12" fill="#0d9488"/>
+<text x="248" y="406" font-size="12">4 processes</text>
+</g></svg>

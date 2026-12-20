@@ -1,0 +1,316 @@
+{
+  "valid": 990039,
+  "malformed": 9961,
+  "top_pages": [
+    {
+      "page": "/",
+      "requests": 151949
+    },
+    {
+      "page": "/courses",
+      "requests": 139410
+    },
+    {
+      "page": "/library",
+      "requests": 127031
+    },
+    {
+      "page": "/admissions",
+      "requests": 114336
+    },
+    {
+      "page": "/events",
+      "requests": 102051
+    },
+    {
+      "page": "/api/search",
+      "requests": 88810
+    },
+    {
+      "page": "/api/catalog",
+      "requests": 76676
+    },
+    {
+      "page": "/news",
+      "requests": 63208
+    },
+    {
+      "page": "/login",
+      "requests": 50884
+    },
+    {
+      "page": "/contact",
+      "requests": 37872
+    }
+  ],
+  "busiest_clients": [
+    {
+      "client": "client-03372",
+      "requests": 247,
+      "first": "2025-01-01T00:01:31Z",
+      "last": "2025-01-01T23:42:02Z"
+    },
+    {
+      "client": "client-01050",
+      "requests": 245,
+      "first": "2025-01-01T00:05:15Z",
+      "last": "2025-01-01T23:37:51Z"
+    },
+    {
+      "client": "client-01927",
+      "requests": 244,
+      "first": "2025-01-01T00:10:16Z",
+      "last": "2025-01-01T23:58:04Z"
+    },
+    {
+      "client": "client-00489",
+      "requests": 243,
+      "first": "2025-01-01T00:18:56Z",
+      "last": "2025-01-01T23:58:43Z"
+    },
+    {
+      "client": "client-00609",
+      "requests": 243,
+      "first": "2025-01-01T00:01:39Z",
+      "last": "2025-01-01T23:56:57Z"
+    },
+    {
+      "client": "client-01219",
+      "requests": 241,
+      "first": "2025-01-01T00:03:40Z",
+      "last": "2025-01-01T23:41:39Z"
+    },
+    {
+      "client": "client-02646",
+      "requests": 241,
+      "first": "2025-01-01T00:01:54Z",
+      "last": "2025-01-01T23:53:51Z"
+    },
+    {
+      "client": "client-00796",
+      "requests": 240,
+      "first": "2025-01-01T00:00:00Z",
+      "last": "2025-01-01T23:57:19Z"
+    },
+    {
+      "client": "client-02404",
+      "requests": 238,
+      "first": "2025-01-01T00:07:52Z",
+      "last": "2025-01-01T23:53:26Z"
+    },
+    {
+      "client": "client-03868",
+      "requests": 238,
+      "first": "2025-01-01T00:04:34Z",
+      "last": "2025-01-01T23:59:50Z"
+    }
+  ],
+  "hourly_errors": [
+    {
+      "hour": "2025-01-01T00:00:00Z",
+      "requests": 41240,
+      "errors": 4215,
+      "error_rate": "4215/41240"
+    },
+    {
+      "hour": "2025-01-01T01:00:00Z",
+      "requests": 41226,
+      "errors": 4161,
+      "error_rate": "4161/41226"
+    },
+    {
+      "hour": "2025-01-01T02:00:00Z",
+      "requests": 41104,
+      "errors": 4142,
+      "error_rate": "4142/41104"
+    },
+    {
+      "hour": "2025-01-01T03:00:00Z",
+      "requests": 41168,
+      "errors": 4178,
+      "error_rate": "4178/41168"
+    },
+    {
+      "hour": "2025-01-01T04:00:00Z",
+      "requests": 41262,
+      "errors": 4154,
+      "error_rate": "4154/41262"
+    },
+    {
+      "hour": "2025-01-01T05:00:00Z",
+      "requests": 41138,
+      "errors": 4041,
+      "error_rate": "4041/41138"
+    },
+    {
+      "hour": "2025-01-01T06:00:00Z",
+      "requests": 41278,
+      "errors": 4293,
+      "error_rate": "4293/41278"
+    },
+    {
+      "hour": "2025-01-01T07:00:00Z",
+      "requests": 41538,
+      "errors": 4176,
+      "error_rate": "4176/41538"
+    },
+    {
+      "hour": "2025-01-01T08:00:00Z",
+      "requests": 41148,
+      "errors": 4195,
+      "error_rate": "4195/41148"
+    },
+    {
+      "hour": "2025-01-01T09:00:00Z",
+      "requests": 41672,
+      "errors": 4170,
+      "error_rate": "4170/41672"
+    },
+    {
+      "hour": "2025-01-01T10:00:00Z",
+      "requests": 41261,
+      "errors": 4226,
+      "error_rate": "4226/41261"
+    },
+    {
+      "hour": "2025-01-01T11:00:00Z",
+      "requests": 41223,
+      "errors": 4233,
+      "error_rate": "4233/41223"
+    },
+    {
+      "hour": "2025-01-01T12:00:00Z",
+      "requests": 40925,
+      "errors": 4052,
+      "error_rate": "4052/40925"
+    },
+    {
+      "hour": "2025-01-01T13:00:00Z",
+      "requests": 41295,
+      "errors": 4025,
+      "error_rate": "4025/41295"
+    },
+    {
+      "hour": "2025-01-01T14:00:00Z",
+      "requests": 41167,
+      "errors": 4102,
+      "error_rate": "4102/41167"
+    },
+    {
+      "hour": "2025-01-01T15:00:00Z",
+      "requests": 41097,
+      "errors": 4099,
+      "error_rate": "4099/41097"
+    },
+    {
+      "hour": "2025-01-01T16:00:00Z",
+      "requests": 41198,
+      "errors": 4197,
+      "error_rate": "4197/41198"
+    },
+    {
+      "hour": "2025-01-01T17:00:00Z",
+      "requests": 41230,
+      "errors": 4088,
+      "error_rate": "4088/41230"
+    },
+    {
+      "hour": "2025-01-01T18:00:00Z",
+      "requests": 41344,
+      "errors": 4186,
+      "error_rate": "4186/41344"
+    },
+    {
+      "hour": "2025-01-01T19:00:00Z",
+      "requests": 41520,
+      "errors": 4152,
+      "error_rate": "4152/41520"
+    },
+    {
+      "hour": "2025-01-01T20:00:00Z",
+      "requests": 41018,
+      "errors": 4093,
+      "error_rate": "4093/41018"
+    },
+    {
+      "hour": "2025-01-01T21:00:00Z",
+      "requests": 41289,
+      "errors": 4113,
+      "error_rate": "4113/41289"
+    },
+    {
+      "hour": "2025-01-01T22:00:00Z",
+      "requests": 41614,
+      "errors": 4168,
+      "error_rate": "4168/41614"
+    },
+    {
+      "hour": "2025-01-01T23:00:00Z",
+      "requests": 41084,
+      "errors": 4150,
+      "error_rate": "4150/41084"
+    }
+  ],
+  "slowest_endpoints": [
+    {
+      "page": "/api/search",
+      "requests": 88810,
+      "total_ms": 57445444,
+      "average_ms": "57445444/88810"
+    },
+    {
+      "page": "/api/catalog",
+      "requests": 76676,
+      "total_ms": 49558115,
+      "average_ms": "49558115/76676"
+    },
+    {
+      "page": "/library",
+      "requests": 127031,
+      "total_ms": 12353888,
+      "average_ms": "12353888/127031"
+    },
+    {
+      "page": "/contact",
+      "requests": 37872,
+      "total_ms": 3680039,
+      "average_ms": "3680039/37872"
+    },
+    {
+      "page": "/events",
+      "requests": 102051,
+      "total_ms": 9914881,
+      "average_ms": "9914881/102051"
+    },
+    {
+      "page": "/admissions",
+      "requests": 114336,
+      "total_ms": 11081402,
+      "average_ms": "11081402/114336"
+    },
+    {
+      "page": "/login",
+      "requests": 50884,
+      "total_ms": 4929555,
+      "average_ms": "4929555/50884"
+    },
+    {
+      "page": "/",
+      "requests": 151949,
+      "total_ms": 14713790,
+      "average_ms": "14713790/151949"
+    },
+    {
+      "page": "/news",
+      "requests": 63208,
+      "total_ms": 6120172,
+      "average_ms": "6120172/63208"
+    },
+    {
+      "page": "/courses",
+      "requests": 139410,
+      "total_ms": 13497620,
+      "average_ms": "13497620/139410"
+    }
+  ]
+}

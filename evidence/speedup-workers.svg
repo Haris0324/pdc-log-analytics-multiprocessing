@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#172033">
+<text x="75" y="28" font-size="20">Speedup by workers (100k lines)</text>
+<text x="12" y="52" font-size="12">speedup</text>
+<path d="M75 345.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="349.0" text-anchor="end" font-size="11">0</text>
+<path d="M75 289.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="293.0" text-anchor="end" font-size="11">0.2</text>
+<path d="M75 233.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="237.0" text-anchor="end" font-size="11">0.4</text>
+<path d="M75 177.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="181.0" text-anchor="end" font-size="11">0.61</text>
+<path d="M75 121.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="125.0" text-anchor="end" font-size="11">0.81</text>
+<path d="M75 65.0 H735" stroke="#e2e8f0"/>
+<text x="67" y="69.0" text-anchor="end" font-size="11">1</text>
+<text x="141.0" y="366" text-anchor="middle" font-size="12">1</text>
+<rect x="93.0" y="157.59885530528612" width="30" height="187.40114469471388" fill="#2563eb"/>
+<text x="109.0" y="153.59885530528612" text-anchor="middle" font-size="10">0.68</text>
+<rect x="125.0" y="153.95118521640282" width="30" height="191.04881478359718" fill="#0d9488"/>
+<text x="141.0" y="149.95118521640282" text-anchor="middle" font-size="10">0.69</text>
+<rect x="157.0" y="153.74188874346046" width="30" height="191.25811125653954" fill="#d97706"/>
+<text x="173.0" y="149.74188874346046" text-anchor="middle" font-size="10">0.69</text>
+<text x="273.0" y="366" text-anchor="middle" font-size="12">2</text>
+<rect x="225.0" y="135.77260784907344" width="30" height="209.22739215092656" fill="#2563eb"/>
+<text x="241.0" y="131.77260784907344" text-anchor="middle" font-size="10">0.75</text>
+<rect x="257.0" y="115.1423676285807" width="30" height="229.8576323714193" fill="#0d9488"/>
+<text x="273.0" y="111.1423676285807" text-anchor="middle" font-size="10">0.83</text>
+<rect x="289.0" y="112.72149843265154" width="30" height="232.27850156734846" fill="#d97706"/>
+<text x="305.0" y="108.72149843265154" text-anchor="middle" font-size="10">0.84</text>
+<text x="405.0" y="366" text-anchor="middle" font-size="12">4</text>
+<rect x="357.0" y="86.55742435222191" width="30" height="258.4425756477781" fill="#2563eb"/>
+<text x="373.0" y="82.55742435222191" text-anchor="middle" font-size="10">0.93</text>
+<rect x="389.0" y="65.0" width="30" height="280.0" fill="#0d9488"/>
+<text x="405.0" y="61.0" text-anchor="middle" font-size="10">1</text>
+<rect x="421.0" y="96.99829466958806" width="30" height="248.00170533041194" fill="#d97706"/>
+<text x="437.0" y="92.99829466958806" text-anchor="middle" font-size="10">0.89</text>
+<text x="537.0" y="366" text-anchor="middle" font-size="12">8</text>
+<rect x="489.0" y="125.24293931586945" width="30" height="219.75706068413055" fill="#2563eb"/>
+<text x="505.0" y="121.24293931586945" text-anchor="middle" font-size="10">0.79</text>
+<rect x="521.0" y="94.08989731988908" width="30" height="250.91010268011092" fill="#0d9488"/>
+<text x="537.0" y="90.08989731988908" text-anchor="middle" font-size="10">0.9</text>
+<rect x="553.0" y="114.75996462782788" width="30" height="230.24003537217212" fill="#d97706"/>
+<text x="569.0" y="110.75996462782788" text-anchor="middle" font-size="10">0.83</text>
+<text x="669.0" y="366" text-anchor="middle" font-size="12">13</text>
+<rect x="621.0" y="196.88805663846176" width="30" height="148.11194336153824" fill="#2563eb"/>
+<text x="637.0" y="192.88805663846176" text-anchor="middle" font-size="10">0.53</text>
+<rect x="653.0" y="166.7727888137601" width="30" height="178.2272111862399" fill="#0d9488"/>
+<text x="669.0" y="162.7727888137601" text-anchor="middle" font-size="10">0.64</text>
+<rect x="685.0" y="172.21375729647662" width="30" height="172.78624270352338" fill="#d97706"/>
+<text x="701.0" y="168.21375729647662" text-anchor="middle" font-size="10">0.62</text>
+<rect x="75" y="395" width="12" height="12" fill="#2563eb"/>
+<text x="93" y="406" font-size="12">64 KiB</text>
+<rect x="230" y="395" width="12" height="12" fill="#0d9488"/>
+<text x="248" y="406" font-size="12">256 KiB</text>
+<rect x="385" y="395" width="12" height="12" fill="#d97706"/>
+<text x="403" y="406" font-size="12">1024 KiB</text>
+</g></svg>
